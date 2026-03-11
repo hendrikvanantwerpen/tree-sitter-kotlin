@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	tree_sitter "github.com/tree-sitter/go-tree-sitter"
-	tree_sitter_kotlin "github.com/fwcd/tree-sitter-kotlin/bindings/go"
+	tree_sitter_kotlin "github.com/hendrikvanantwerpen/tree-sitter-kotlin/bindings/go"
 )
 
 func TestCanLoadGrammar(t *testing.T) {
